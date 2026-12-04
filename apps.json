@@ -31,11 +31,11 @@
       "localizedDescription": "Automatically updated ArrMatey IPA.",
       "versions": [
         {
-          "version": "1.2.1",
-          "date": "2026-11-20",
+          "version": "1.2.2",
+          "date": "2026-12-03",
           "downloadURL": "https://github.com/SubjectGinger/sidestore-source/releases/download/arrmatey-latest/ArrMatey.ipa",
-          "size": 23857427,
-          "localizedDescription": "## What's Changed\r\n* uprev to 1.2.0 by @owenlejeune in https://github.com/owenlejeune/ArrMatey/pull/476\r\n* fix for sonarr api checking by @owenlejeune in https://github.com/owenlejeune/ArrMatey/pull/481\r\n* replce mlkit with xing by @owenlejeune in https://github.com/owenlejeune/ArrMatey/pull/480\r\n\r\n\r\n**Full Changelog**: https://github.com/owenlejeune/ArrMatey/compare/v1.2.0...v1.2.1"
+          "size": 23912604,
+          "localizedDescription": "## What's Changed\r\n* uprev to 1.2.1 by @owenlejeune in https://github.com/owenlejeune/ArrMatey/pull/482\r\n* features for foldables by @owenlejeune in https://github.com/owenlejeune/ArrMatey/pull/492\r\n* fix sonarr date serialzation by @owenlejeune in https://github.com/owenlejeune/ArrMatey/pull/494\r\n* add filters to discover 'see more' pages by @owenlejeune in https://github.com/owenlejeune/ArrMatey/pull/493\r\n* chore(deps): update dependency com.diffplug.spotless to v8.12.0 by @renovate[bot] in https://github.com/owenlejeune/ArrMatey/pull/491\r\n* fix(deps): update dependency com.google.zxing:core to v3.5.4 by @renovate[bot] in https://github.com/owenlejeune/ArrMatey/pull/488\r\n* ensure sonarr api version is determined before making network calls by @owenlejeune in https://github.com/owenlejeune/ArrMatey/pull/495\r\n* remove extra sort options + ios implementation by @owenlejeune in https://github.com/owenlejeune/ArrMatey/pull/496\r\n* fix search crashing when results use non-unique/non-null ids by @owenlejeune in https://github.com/owenlejeune/ArrMatey/pull/498\r\n* fix crash with chaptarr library by @owenlejeune in https://github.com/owenlejeune/ArrMatey/pull/500\r\n\r\n\r\n**Full Changelog**: https://github.com/owenlejeune/ArrMatey/compare/v1.2.1...v1.2.2"
         }
       ],
       "iconURL": "https://raw.githubusercontent.com/SubjectGinger/sidestore-source/main/arrmatey-icon.png"
